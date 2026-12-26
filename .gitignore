@@ -1,0 +1,10 @@
+node_modules/
+.test/
+dist/
+android/
+release/
+assets/scene.js
+assets/arena.png
+assets/poster.png
+*.log
+.env*

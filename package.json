@@ -1,0 +1,21 @@
+{
+  "name": "slap-league",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tools/game-test.cjs && node tools/platform-test.cjs && node tools/layout-test.cjs && node tools/balance-test.cjs && node tools/route-test.cjs && node tools/swipe-test.cjs && node tools/touch-test.cjs && node tools/simulate.cjs",
+    "profile": "node tools/frame-test.cjs && node tools/render-test.cjs && node tools/play-profile.cjs",
+    "bake": "node tools/bake.cjs",
+    "media": "node tools/capture.cjs && node tools/poster.cjs",
+    "simulate": "node tools/simulate.cjs"
+  },
+  "devDependencies": {
+    "@vkontakte/vk-bridge": "^3.1.0",
+    "esbuild": "0.28.2",
+    "fflate": "^0.8.4",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.2",
+    "three": "0.187.0"
+  },
+  "version": "2.0.0"
+}

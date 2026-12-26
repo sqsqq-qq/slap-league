@@ -1,0 +1,8 @@
+Arm and hand mesh, bind positions and skin weights
+Quaternius — Universal Base Characters, Superhero Male
+CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+Author and license https://quaternius.com/packs/universalbasecharacters
+Source files https://github.com/olccamy/CanvasPro/tree/master/assets/characters/quaternius/universal-base
+Source glTF Superhero_Male_FullBody.gltf and Superhero_Male_FullBody.bin
+Adaptation for Slap League includes arm extraction, joint remapping, custom proportions, retargeting and materials.
+Use node tools/prepare-arm.mjs path/to/Superhero_Male_FullBody.gltf to regenerate assets/arm.glb using the original pair.
